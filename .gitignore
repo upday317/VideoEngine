@@ -1,0 +1,103 @@
+# ─── Secrets & credentials ───
+google_service_account.json
+google_api_key.txt
+kuangyu-places-geocoding.txt
+.env
+.env.*
+!frontend/.env.example
+config.yaml
+config.yaml.bak
+
+# ─── AI model weights (huge, re-downloadable) ───
+checkpoints/
+checkpoints_v2/
+weights/
+models/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.pkl
+
+# ─── Output / cache ───
+api/outputs/
+api/processed/
+output/
+cache/
+mega_downloads/
+*.mp4
+*.wav
+*.mp3
+
+# ─── Python ───
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv*/
+mega_venv/
+
+# ─── Node ───
+node_modules/
+frontend/dist/
+
+# ─── Large AI repos (whole folders, not our custom code) ───
+SadTalker/
+OpenVoice/
+AnimateDiff/
+ComfyUI/
+IDM-VTON/
+LatentSync/
+hallo2/
+kohya_ss/
+RIFE/
+Rope/
+VideoEngine/
+vocal_extractor/
+ai-studio/
+
+# ─── Misc binaries & installers ───
+*.exe
+Miniconda3-*.sh
+cloudflared
+
+# ─── Tunnel log / temp ───
+*.log
+
+# ─── IDE & OS ───
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ─── Other personal files in this workspace ───
+AOI商圈地圖/
+LINE_Bot/
+광yu/
+guangyu-realestate/
+光宇地產OS/
+append_*.py
+build_*.py
+building_*.py
+check_*.py
+create_*.py
+download_*.py
+fetch_*.py
+generate_map.py
+scrape_*.py
+test_*.py
+whitespace_lib.py
+local_agent.py
+mega_download.py
+app.py
+paste_image.ahk
+MyModelfile
+progress_report.txt
+task_*.md
+ui_preview.html
+LIFE-5_*.md
+.bashrc
+data/
